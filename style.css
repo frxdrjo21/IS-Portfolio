@@ -285,3 +285,8 @@ footer {
   background: #8b9cff;
   color: #0b1020;
 }
+
+.container {
+    width: min(100% - 48px, 1200px);
+    margin-inline: auto;
+}
