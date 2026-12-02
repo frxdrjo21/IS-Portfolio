@@ -568,25 +568,27 @@
           </div>
         </div>
 
-        <form class="contact-form-card spotlight-card" id="contactForm">
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form-card spotlight-card" id="contactForm">
+          <input type="hidden" name="access_key" value="eda1422c-750d-49a5-83fd-775a8351e9ea">
+
           <div class="form-group">
             <label for="senderName">NAME *</label>
-            <input type="text" id="senderName" required placeholder="Your full name">
+            <input type="text" id="senderName" name="name" required placeholder="Your full name">
           </div>
 
           <div class="form-group">
             <label for="senderEmail">EMAIL *</label>
-            <input type="email" id="senderEmail" required placeholder="your@email.com">
+            <input type="email" id="senderEmail" name="email" required placeholder="your@email.com">
           </div>
 
           <div class="form-group">
             <label for="senderSubject">SUBJECT</label>
-            <input type="text" id="senderSubject" placeholder="What's this about?">
+            <input type="text" id="senderSubject" name="subject" placeholder="What's this about?">
           </div>
 
           <div class="form-group">
             <label for="senderMessage">MESSAGE *</label>
-            <textarea id="senderMessage" rows="4" required placeholder="Tell me about your project or inquiry..."></textarea>
+            <textarea id="senderMessage" name="message" rows="4" required placeholder="Tell me about your project or inquiry..."></textarea>
           </div>
 
           <button type="submit" class="button primary form-submit-btn magnetic">
