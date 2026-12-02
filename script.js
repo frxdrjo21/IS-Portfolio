@@ -26,7 +26,6 @@ window.addEventListener('scroll', () => {
   const docHeight = document.documentElement.scrollHeight - window.innerHeight;
   scrollProgress.style.width = `${docHeight > 0 ? (scrollTop / docHeight) * 100 : 0}%`;
 
-  // Active nav highlight on scroll
   let current = '';
   sections.forEach(sec => {
     if (scrollTop >= sec.offsetTop - 160) {
@@ -117,8 +116,9 @@ document.querySelectorAll('.magnetic').forEach(btn => {
   });
 });
 
-// Interactive Modal for Projects & Certificates
+// Interactive Modal for Projects & PDF Certificates
 const modal = document.getElementById('infoModal');
+const modalBox = document.querySelector('.modal-box');
 const closeModalBtn = document.getElementById('closeModal');
 
 const modalItems = {
@@ -155,27 +155,14 @@ const modalItems = {
       </div>
     `,
     tags: ['Java OOP', 'GoTyme Bank', 'Maya']
-  },
-  'cisco': {
-    eyebrow: 'CREDENTIAL · CISCO NETACAD',
-    title: 'Cisco Networking Academy',
-    desc: 'Completed during 1st year, 2nd semester in BSIS—covering network topologies, IPv4/IPv6 fundamentals, and systematic troubleshooting.',
-    extra: '',
-    tags: ['Cisco NetAcad', 'Networking', 'Troubleshooting']
-  },
-  'linkedin': {
-    eyebrow: 'CREDENTIAL · LINKEDIN LEARNING',
-    title: 'IT & Software Foundations',
-    desc: 'Completed foundational coursework in programming logic, technical support workflows, and system administration concepts.',
-    extra: '',
-    tags: ['LinkedIn Learning', 'IT Support', 'Programming']
   }
 };
 
-function openModal(key) {
+function openProjectModal(key) {
   const item = modalItems[key];
   if (!item) return;
 
+  modalBox.classList.remove('wide-modal');
   document.getElementById('modalEyebrow').textContent = item.eyebrow;
   document.getElementById('modalTitle').textContent = item.title;
   document.getElementById('modalDesc').textContent = item.desc;
@@ -204,11 +191,32 @@ function openModal(key) {
 }
 
 document.querySelectorAll('.clickable-project').forEach(el => {
-  el.addEventListener('click', () => openModal(el.getAttribute('data-project')));
+  el.addEventListener('click', () => openProjectModal(el.getAttribute('data-project')));
 });
 
-document.querySelectorAll('[data-cert]').forEach(el => {
-  el.addEventListener('click', () => openModal(el.getAttribute('data-cert')));
+// PDF Certificate Preview Modal
+document.querySelectorAll('[data-pdf]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const pdfPath = btn.getAttribute('data-pdf');
+    const title = btn.getAttribute('data-cert-title');
+    const verifyUrl = btn.getAttribute('data-verify');
+
+    modalBox.classList.add('wide-modal');
+    document.getElementById('modalEyebrow').textContent = 'CISCO NETWORKING ACADEMY CREDENTIAL';
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDesc').textContent = '';
+    document.getElementById('modalInteractiveArea').innerHTML = `
+      <iframe src="${pdfPath}#toolbar=0" class="pdf-viewer-frame" title="${title}"></iframe>
+      <div style="display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+        <a href="${verifyUrl}" target="_blank" rel="noopener noreferrer" class="button secondary">Verify on LinkedIn ↗</a>
+        <a href="${pdfPath}" download class="button primary">⬇ Download Certificate</a>
+      </div>
+    `;
+    document.getElementById('modalTags').innerHTML = '';
+
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  });
 });
 
 closeModalBtn.addEventListener('click', () => {
