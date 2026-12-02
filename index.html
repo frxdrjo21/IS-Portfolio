@@ -3,140 +3,598 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Fred Rojo Penetrante, a 2nd Year BSIS student.">
-  <title>Fred Rojo Penetrante | IS Student (2nd Year)</title>
+  <meta name="description" content="Personal portfolio of Fred Rojo Penetrante, 2nd Year BSIS Student at CHMSU.">
+  <title>Fred Rojo Penetrante | IS Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  
+  <!-- Scroll Progress & Ambient Glow -->
   <div class="scroll-progress" id="scrollProgress"></div>
   <div class="ambient-bg" aria-hidden="true">
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
   </div>
 
+  <!-- Navigation Header -->
   <header class="site-header">
-    <a class="logo" href="#home">frxd_rjo21<span class="dot">.</span><span class="java-badge">java</span></a>
+    <a class="logo" href="#home">frxd_rjo21<span class="accent-dot">.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="nav">
+      <a href="#home" class="active">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#certs">Certs</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a href="#contact" class="button primary nav-cta magnetic">Let's Connect</a>
   </header>
 
   <main>
+    <!-- HERO SECTION -->
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow hero-animate">BSIS STUDENT · <span id="typed-role">INCOMING FULL-STACK DEVELOPER</span><span class="cursor">|</span></p>
-        <h1 class="hero-animate">Hello, I'm <span class="gradient-text">Fred Rojo Penetrante</span></h1>
-        <p class="intro hero-animate">I’m a student interested in information systems, technology, and creating useful digital solutions.</p>
+        <p class="eyebrow-greeting hero-animate">Hello, I'm</p>
+        <h1 class="hero-animate">Fred Rojo<br><span class="gradient-text">Penetrante</span></h1>
+        <p class="role-line hero-animate">I'm a <span id="typed-role" class="typed-highlight">BSIS Student</span><span class="cursor">|</span></p>
+        <p class="intro hero-animate">
+          Bridging information systems, software logic, and IT infrastructure — building practical Java applications, responsive web experiences, and reliable technical solutions.
+        </p>
+
         <div class="actions hero-animate">
-          <a class="button primary magnetic" href="#projects">View My Projects</a>
-          <a class="button secondary magnetic" href="#contact">Contact Me</a>
+          <a class="button primary magnetic" href="#projects">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            View Projects
+          </a>
+          <a class="button secondary magnetic" href="#contact">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Get In Touch
+          </a>
+        </div>
+
+        <div class="follow-row hero-animate">
+          <span>FOLLOW</span>
+          <div class="circle-socials">
+            <a href="https://www.facebook.com/frxd.rxjo.21" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/frxd_rjo.java/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+            <a href="https://github.com/frxdrjo21" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+          </div>
+        </div>
+
+        <!-- Bottom Metrics Row -->
+        <div class="hero-stats hero-animate">
+          <div class="stat-item">
+            <strong>6+</strong>
+            <span>PROJECTS & MILESTONES</span>
+          </div>
+          <div class="stat-item">
+            <strong>2+</strong>
+            <span>CERTIFICATIONS</span>
+          </div>
+          <div class="stat-item">
+            <strong>2nd</strong>
+            <span>YEAR BSIS (CHMSU)</span>
+          </div>
+          <div class="stat-item">
+            <strong>∞</strong>
+            <span>CURIOSITY</span>
+          </div>
         </div>
       </div>
 
-      <div class="hero-card tilt-card spotlight-card hero-animate" aria-label="Profile card">
-        <div class="avatar-ring">
-          <div class="avatar">FP</div>
-        </div>
-        <p class="card-label">WELCOME TO frxd_rjo21</p>
-        <p class="card-note">Coding anytime. Debug for the future.</p>
-        <div class="status-pill">
-          <span class="pulse-dot"></span> Open for collaborations
+      <!-- Right Portrait Frame with Floating Badges -->
+      <div class="hero-visual hero-animate">
+        <div class="portrait-frame spotlight-card tilt-card">
+          <!-- Replace this div with <img src="your-photo.jpg" alt="Fred Rojo Penetrante"> when ready -->
+          <div class="portrait-placeholder">
+            <div class="monogram">FP</div>
+            <p class="mono-sub">frxd_rjo21.java</p>
+            <span class="mono-status"><span class="pulse-dot"></span> Coding anytime. Debug for the future.</span>
+          </div>
+
+          <!-- Floating Badge 1 (Top Left) -->
+          <div class="floating-badge badge-top-left">
+            <div class="badge-icon"></></div>
+            <div>
+              <strong>Software & Web</strong>
+              <small>Java · HTML · CSS</small>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2 (Bottom Right) -->
+          <div class="floating-badge badge-bottom-right">
+            <div class="badge-icon">⌘</div>
+            <div>
+              <strong>IT & Networking</strong>
+              <small>OS · Hardware · Support</small>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- ABOUT ME SECTION (Education Timeline + Right Cards) -->
     <section class="section reveal" id="about">
-      <p class="eyebrow">GET TO KNOW ABOUT ME</p>
-      <h2>About Me</h2>
-      <p class="section-copy">I’m currently taking 2nd year Bachelor of Science in Information Systems in Carlos Hilado Memorial State University in Talisay (Main) Campus.</p>
+      <div class="pill-badge">ABOUT ME</div>
+      <h2>Who Am I?</h2>
+      <p class="section-copy">
+        A passionate Information Systems student with growing expertise in object-oriented programming, web development, and IT troubleshooting — committed to building useful, reliable digital solutions.
+      </p>
+
+      <div class="about-grid">
+        <!-- Left Column: Education & Involvement Timeline -->
+        <div>
+          <div class="sub-pill">🎓 EDUCATION & CAMPUS</div>
+          <div class="timeline stagger-grid">
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card spotlight-card">
+                <div class="card-head-row">
+                  <h3>BS in Information Systems</h3>
+                  <span class="year-tag">2025 – Present</span>
+                </div>
+                <p class="org-name">🏛 Carlos Hilado Memorial State University (Talisay Main)</p>
+                <p class="card-text">
+                  Currently a 2nd-year student (BSIS 2D) studying software development, enterprise architecture frameworks, database systems, and information systems analysis.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card spotlight-card">
+                <div class="card-head-row">
+                  <h3>CHMSU Sportsfest — Cheerdance</h3>
+                  <span class="year-tag">2026</span>
+                </div>
+                <p class="org-name">🏆 Unit IV Representative (2nd Runner-Up)</p>
+                <p class="card-text">
+                  Collaborated and performed with Unit IV during campus intramurals, building discipline, teamwork, and campus spirit alongside academics.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <div class="timeline-card spotlight-card">
+                <div class="card-head-row">
+                  <h3>Foundational Computing & IT Support</h3>
+                  <span class="year-tag">1st Year – Present</span>
+                </div>
+                <p class="org-name">💻 Cisco Networking Academy & LinkedIn Learning</p>
+                <p class="card-text">
+                  Completed structured modules in networking fundamentals, operating system installations across devices, and technical troubleshooting.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Highlight Cards -->
+        <div class="about-side-cards stagger-grid">
+          <div class="info-card spotlight-card tilt-card">
+            <div class="info-card-header">
+              <div class="square-icon">🌱</div>
+              <div>
+                <h3>BSIS 2D — CHMSU</h3>
+                <small>Information Systems · Talisay Campus</small>
+              </div>
+            </div>
+            <p class="card-text">
+              Focusing on bridging business processes and technology through structured system modeling, Java OOP applications, and clean web interfaces.
+            </p>
+          </div>
+
+          <div class="info-card spotlight-card tilt-card">
+            <div class="info-card-header">
+              <div class="square-icon">💡</div>
+              <div>
+                <h3>My Approach</h3>
+                <small>Philosophy & Work Style</small>
+              </div>
+            </div>
+            <p class="card-text">
+              Great software starts with strong fundamentals. Combining hands-on hardware/OS knowledge with clean, modular code ensures every project is practical and resilient.
+            </p>
+          </div>
+
+          <div class="info-card spotlight-card tilt-card">
+            <div class="info-card-header">
+              <div class="square-icon">🎯</div>
+              <div>
+                <h3>Currently Focused On</h3>
+                <small>Goals & Interests</small>
+              </div>
+            </div>
+            <p class="card-text">
+              Advancing Java application development (such as my digital banking prototype), deepening Python and full-stack web skills, and preparing for future IS capstone builds.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- SKILLS SECTION (Grouped Cards with Pill Tags) -->
     <section class="section reveal" id="skills">
-      <p class="eyebrow">WHAT I'M LEARNING</p>
-      <h2>My Skills</h2>
-      <div class="skill-grid stagger-grid">
-        <div class="skill spotlight-card tilt-card">HTML <small>Web structure</small></div>
-        <div class="skill spotlight-card tilt-card">CSS <small>Web styling</small></div>
-        <div class="skill spotlight-card tilt-card">Java <small>Programming</small></div>
-        <div class="skill spotlight-card tilt-card">C <small>Programming</small></div>
-        <div class="skill spotlight-card tilt-card">Networking <small>Computer networks</small></div>
-        <div class="skill spotlight-card tilt-card">Troubleshooting <small>Technical support</small></div>
-        <div class="skill spotlight-card tilt-card">Problem Solving <small>Analytical thinking</small></div>
-        <div class="skill spotlight-card tilt-card">Installing Operating System <small>In different devices</small></div>
-      </div>
+      <div class="pill-badge">SKILLS</div>
+      <h2>Technical Expertise</h2>
+      <p class="section-copy">
+        A purposefully curated toolkit spanning programming, web development, IT infrastructure, and analytical problem-solving — continuously expanding each semester.
+      </p>
 
-      <p class="hint">More skills incoming. Check back soon.</p>
+      <div class="skills-category-grid stagger-grid">
+        <!-- Category 1 -->
+        <div class="skill-cat-card spotlight-card tilt-card">
+          <div class="info-card-header">
+            <div class="square-icon">⚡</div>
+            <div>
+              <h3>Frontend & Web</h3>
+              <small>Web Development</small>
+            </div>
+          </div>
+          <div class="pill-list">
+            <span class="tech-pill">HTML5</span>
+            <span class="tech-pill">CSS3</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Responsive Design</span>
+            <span class="tech-pill">DOM Manipulation</span>
+            <span class="tech-pill">UI Prototyping</span>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="skill-cat-card spotlight-card tilt-card">
+          <div class="info-card-header">
+            <div class="square-icon">☕</div>
+            <div>
+              <h3>Programming & Logic</h3>
+              <small>Software Foundations</small>
+            </div>
+          </div>
+          <div class="pill-list">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">C Programming</span>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Object-Oriented (OOP)</span>
+            <span class="tech-pill">CLI Applications</span>
+            <span class="tech-pill">Problem Solving</span>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="skill-cat-card spotlight-card tilt-card">
+          <div class="info-card-header">
+            <div class="square-icon">🌐</div>
+            <div>
+              <h3>Hardware & Networking</h3>
+              <small>IT Infrastructure & Support</small>
+            </div>
+          </div>
+          <div class="pill-list">
+            <span class="tech-pill">Computer Networking</span>
+            <span class="tech-pill">OS Installation</span>
+            <span class="tech-pill">Technical Troubleshooting</span>
+            <span class="tech-pill">System Diagnostics</span>
+            <span class="tech-pill">Cisco NetAcad</span>
+          </div>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="skill-cat-card spotlight-card tilt-card">
+          <div class="info-card-header">
+            <div class="square-icon">🛠️</div>
+            <div>
+              <h3>Dev Tools & IS Workflow</h3>
+              <small>Tooling & Systems</small>
+            </div>
+          </div>
+          <div class="pill-list">
+            <span class="tech-pill">Git</span>
+            <span class="tech-pill">GitHub</span>
+            <span class="tech-pill">Vercel</span>
+            <span class="tech-pill">VS Code</span>
+            <span class="tech-pill">SIPOC & TOGAF</span>
+            <span class="tech-pill">AI-Assisted Dev</span>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- FEATURED PROJECTS SECTION -->
     <section class="section reveal" id="projects">
-      <p class="eyebrow">WHAT I'VE WORKED ON</p>
+      <div class="pill-badge">PORTFOLIO</div>
       <h2>Featured Projects</h2>
+      <p class="section-copy">
+        Practical applications, programming exercises, and web builds developed during my BSIS journey. Click any card to inspect details or run the live demo.
+      </p>
+
       <div class="project-grid stagger-grid">
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">01</span>
+        <article class="project-card spotlight-card tilt-card clickable-project" data-project="01">
+          <div class="card-head-row">
+            <span class="project-num">01</span>
+            <span class="status-tag">Java CLI</span>
+          </div>
           <h3>Java Console Program</h3>
-          <p>A simple Java application created as part of my programming practice.</p>
-          <span class="tag">Java</span>
+          <p>A structured Java console application built using object-oriented programming principles, input handling, and modular logic.</p>
+          <div class="pill-list" style="margin-top:auto;">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">OOP</span>
+          </div>
         </article>
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">02</span>
+
+        <article class="project-card spotlight-card tilt-card clickable-project" data-project="02">
+          <div class="card-head-row">
+            <span class="project-num">02</span>
+            <span class="status-tag">Frontend</span>
+          </div>
           <h3>Web Design Practice</h3>
-          <p>A responsive website concept built while learning HTML and CSS.</p>
-          <span class="tag">HTML · CSS</span>
+          <p>A responsive personal website concept engineered from scratch using semantic HTML5, modern CSS Grid, and smooth animations.</p>
+          <div class="pill-list" style="margin-top:auto;">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">CSS</span>
+            <span class="tech-pill">JavaScript</span>
+          </div>
         </article>
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">03</span>
-          <h3>Developing Bank Project App made in Java</h3>
-          <p>A simple bank account turns into digital banks with decent savings interest rate like 3.0% in GoTyme Bank.</p>
-          <span class="tag">GoTyme Bank · Maya</span>
-        </article>
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">04</span>
-          <h3>Certifications in Cisco Networking Academy & LinkedIn Learning</h3>
-          <p>Completed during my 2nd semester as a 1st year BSIS student.</p>
-          <span class="tag">Cisco Networking Academy · LinkedIn Learning</span>
-        </article>
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">05</span>
-          <h3>Cheerdance Competition — CHMSU Sportsfest 2026</h3>
-          <p>Represented Unit IV and placed 2nd Runner-Up (Champion: Unit III).</p>
-          <span class="tag">LET'S GO UNIT IV!</span>
-        </article>
-        <article class="project spotlight-card tilt-card">
-          <span class="project-number">06</span>
-          <h3>More Activities and Projects Soon</h3>
-          <p>Check back soon for more info.</p>
-          <span class="tag">DEVELOPING FULL SITE...</span>
+
+        <article class="project-card spotlight-card tilt-card clickable-project" data-project="03">
+          <div class="card-head-row">
+            <span class="project-num">03</span>
+            <span class="status-tag live">Live Demo ⚡</span>
+          </div>
+          <h3>Developing Bank Project App in Java</h3>
+          <p>A digital banking prototype inspired by GoTyme Bank & Maya—featuring savings accounts, 3.0% p.a. interest, and 20% withholding tax computation.</p>
+          <div class="pill-list" style="margin-top:auto;">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">GoTyme Bank</span>
+            <span class="tech-pill">Maya</span>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="contact-section reveal" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p>
-      <h2>Have a project or opportunity?</h2>
-      <p>Feel free to reach out. I’d be happy to connect.</p>
-      <div class="contact-actions">
-        <a class="button primary magnetic" href="mailto:fredrojo272@gmail.com">Email Me</a>
-        <a class="button secondary magnetic" href="tel:09511221139">Call Me</a>
-      </div>
+    <!-- CREDENTIALS / CERTIFICATIONS SECTION (Matching Screenshot 3 & 4) -->
+    <section class="section reveal" id="certs">
+      <div class="pill-badge">CREDENTIALS</div>
+      <h2>Certifications</h2>
+      <p class="section-copy">
+        Recognized qualifications and coursework validating my competencies in networking fundamentals, technical support, and software development.
+      </p>
 
-      <div class="social-links">
-        <a class="magnetic" href="https://www.facebook.com/frxd.rxjo.21" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a class="magnetic" href="https://www.instagram.com/frxd_rjo.java/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a class="magnetic" href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="magnetic" href="https://www.threads.com/@frxd_rjo.java" target="_blank" rel="noopener noreferrer">Threads</a>
+      <div class="cert-grid stagger-grid">
+        <!-- Cert 1 -->
+        <div class="cert-card spotlight-card tilt-card">
+          <div class="cert-top-row">
+            <div class="square-icon">🌐</div>
+            <span class="issuer-pill">Cisco NetAcad</span>
+          </div>
+          <h3>Cisco Networking Academy</h3>
+          <p class="issuer-sub">🛡️ Cisco Networking Academy · 1st Year (2nd Sem)</p>
+
+          <div class="cert-preview-box">
+            <div class="cert-mock">
+              <small>CERTIFICATE OF COMPLETION</small>
+              <strong>Fred Rojo Penetrante</strong>
+              <span>Networking Essentials & Troubleshooting</span>
+            </div>
+          </div>
+
+          <p class="skills-gained-label">SKILLS GAINED</p>
+          <div class="pill-list">
+            <span class="tech-pill">Network Fundamentals</span>
+            <span class="tech-pill">IP Addressing</span>
+            <span class="tech-pill">Basic Troubleshooting</span>
+          </div>
+
+          <div class="cert-actions">
+            <button type="button" class="button secondary cert-btn" data-cert="cisco">👁 Preview</button>
+            <a href="#contact" class="button primary cert-btn">Request Copy</a>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-card spotlight-card tilt-card">
+          <div class="cert-top-row">
+            <div class="square-icon">💼</div>
+            <span class="issuer-pill">LinkedIn Learning</span>
+          </div>
+          <h3>IT & Software Foundations</h3>
+          <p class="issuer-sub">🛡️ LinkedIn Learning · BSIS Coursework</p>
+
+          <div class="cert-preview-box">
+            <div class="cert-mock">
+              <small>CERTIFICATE OF COMPLETION</small>
+              <strong>Fred Rojo Penetrante</strong>
+              <span>Programming & Technical Support Fundamentals</span>
+            </div>
+          </div>
+
+          <p class="skills-gained-label">SKILLS GAINED</p>
+          <div class="pill-list">
+            <span class="tech-pill">Analytical Thinking</span>
+            <span class="tech-pill">OS Deployment</span>
+            <span class="tech-pill">Programming Logic</span>
+          </div>
+
+          <div class="cert-actions">
+            <button type="button" class="button secondary cert-btn" data-cert="linkedin">👁 Preview</button>
+            <a href="#contact" class="button primary cert-btn">Request Copy</a>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="cert-card spotlight-card tilt-card">
+          <div class="cert-top-row">
+            <div class="square-icon">🚀</div>
+            <span class="issuer-pill">In Progress</span>
+          </div>
+          <h3>Upcoming IS & Cloud Tracks</h3>
+          <p class="issuer-sub">🛡️ 2nd Year BSIS · CHMSU Talisay</p>
+
+          <div class="cert-preview-box">
+            <div class="cert-mock">
+              <small>CONTINUOUS LEARNING</small>
+              <strong>frxd_rjo21</strong>
+              <span>Enterprise Systems & Full-Stack Web</span>
+            </div>
+          </div>
+
+          <p class="skills-gained-label">TARGET SKILLS</p>
+          <div class="pill-list">
+            <span class="tech-pill">Database Management</span>
+            <span class="tech-pill">Enterprise Architecture</span>
+            <span class="tech-pill">Full-Stack Dev</span>
+          </div>
+
+          <div class="cert-actions">
+            <a href="#projects" class="button secondary cert-btn" style="width:100%; text-align:center;">View Roadmap</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (Matching Screenshot 2: 2-Column Info + Form) -->
+    <section class="section reveal" id="contact">
+      <div class="pill-badge">CONTACT</div>
+      <h2>Let's Work Together</h2>
+
+      <div class="contact-grid">
+        <!-- Left Info -->
+        <div class="contact-info-col">
+          <p class="section-copy" style="margin-top:0;">
+            Whether you want to collaborate on a Java or web project, discuss Information Systems concepts, or just say hello — I'm always open to meaningful connections and opportunities.
+          </p>
+
+          <div class="contact-list">
+            <a href="mailto:fredrojo272@gmail.com" class="contact-item">
+              <div class="square-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <span>fredrojo272@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:09511221139" class="contact-item">
+              <div class="square-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <span>0951 122 1139</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="square-icon">📍</div>
+              <div>
+                <strong>Location</strong>
+                <span>Talisay / Bacolod, Negros Occidental, PH</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="square-icon">✅</div>
+              <div>
+                <strong>Availability</strong>
+                <span>Open to student collaborations & projects</span>
+              </div>
+            </div>
+
+            <a href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="square-icon">in</div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/fred-rojo-penetrante-355706441</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <form class="contact-form-card spotlight-card" id="contactForm">
+          <div class="form-group">
+            <label for="senderName">NAME *</label>
+            <input type="text" id="senderName" required placeholder="Your full name">
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">EMAIL *</label>
+            <input type="email" id="senderEmail" required placeholder="your@email.com">
+          </div>
+
+          <div class="form-group">
+            <label for="senderSubject">SUBJECT</label>
+            <input type="text" id="senderSubject" placeholder="What's this about?">
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage">MESSAGE *</label>
+            <textarea id="senderMessage" rows="4" required placeholder="Tell me about your project or inquiry..."></textarea>
+          </div>
+
+          <button type="submit" class="button primary form-submit-btn magnetic">
+            ➤ Send Message
+          </button>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year"></span> Fred Rojo Penetrante. Built with HTML, CSS & JavaScript.</p>
+  <!-- 4-COLUMN FOOTER (Matching Screenshot 1) -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">Fred Rojo Penetrante</a>
+        <p>2nd Year BSIS Student at CHMSU. Building at the intersection of information systems, Java logic, and the modern web.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>NAVIGATE</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>PROJECTS</h4>
+        <a href="#projects">Java Console Program</a>
+        <a href="#projects">Web Design Practice</a>
+        <a href="#projects">Java Digital Bank App ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>CONNECT</h4>
+        <a href="https://github.com/frxdrjo21" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://www.facebook.com/frxd.rxjo.21" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.instagram.com/frxd_rjo.java/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://www.threads.com/@frxd_rjo.java" target="_blank" rel="noopener noreferrer">Threads ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> <span>Fred Rojo Penetrante</span>. All rights reserved.</p>
+      <div class="circle-socials">
+        <a href="https://github.com/frxdrjo21" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+        <a href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://www.facebook.com/frxd.rxjo.21" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+      </div>
+    </div>
   </footer>
+
+  <!-- Interactive Modal (Projects & Certs) -->
+  <div class="modal-backdrop" id="infoModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">✕</button>
+      <span class="eyebrow-greeting" id="modalEyebrow">PROJECT 01</span>
+      <h3 id="modalTitle">Title</h3>
+      <p class="modal-desc" id="modalDesc">Description</p>
+      <div id="modalInteractiveArea"></div>
+      <div class="pill-list" id="modalTags"></div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
