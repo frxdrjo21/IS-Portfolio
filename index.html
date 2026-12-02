@@ -3,15 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of a BSIS student.">
+  <meta name="description" content="Personal portfolio of Fred Rojo Penetrante, a 2nd Year BSIS student.">
   <title>Fred Rojo Penetrante | IS Student (2nd Year)</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
   <header class="site-header">
-    <a class="logo" href="#home">frxd_rjo21<span>
-      <div class="java"></div></span>
-    </a>
+    <a class="logo" href="#home">frxd_rjo21<span class="dot">.</span><span class="java-badge">java</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="nav">
       <a href="#about">About</a>
@@ -24,105 +29,107 @@
   <main>
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow">BSIS STUDENT · INCOMING FULL-STACK DEVELOPER</p>
-        <h1>Hello, I'm <span>Fred Rojo Penetrante</span></h1>
-        <p class="intro">I’m a student interested in information systems, technology, and creating useful digital solutions.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">View My Projects</a>
-          <a class="button secondary" href="#contact">Contact Me</a>
+        <p class="eyebrow hero-animate">BSIS STUDENT · <span id="typed-role">INCOMING FULL-STACK DEVELOPER</span><span class="cursor">|</span></p>
+        <h1 class="hero-animate">Hello, I'm <span class="gradient-text">Fred Rojo Penetrante</span></h1>
+        <p class="intro hero-animate">I’m a student interested in information systems, technology, and creating useful digital solutions.</p>
+        <div class="actions hero-animate">
+          <a class="button primary magnetic" href="#projects">View My Projects</a>
+          <a class="button secondary magnetic" href="#contact">Contact Me</a>
         </div>
       </div>
-      <div class="hero-card" aria-label="Profile placeholder">
-        <div class="avatar">FP</div>
+
+      <div class="hero-card tilt-card spotlight-card hero-animate" aria-label="Profile card">
+        <div class="avatar-ring">
+          <div class="avatar">FP</div>
+        </div>
         <p class="card-label">WELCOME TO frxd_rjo21</p>
         <p class="card-note">Coding anytime. Debug for the future.</p>
+        <div class="status-pill">
+          <span class="pulse-dot"></span> Open for collaborations
+        </div>
       </div>
     </section>
 
-    <section class="reveal" id="about">
+    <section class="section reveal" id="about">
       <p class="eyebrow">GET TO KNOW ABOUT ME</p>
       <h2>About Me</h2>
       <p class="section-copy">I’m currently taking 2nd year Bachelor of Science in Information Systems in Carlos Hilado Memorial State University in Talisay (Main) Campus.</p>
     </section>
 
-    <section class="reveal" id="skills">
+    <section class="section reveal" id="skills">
       <p class="eyebrow">WHAT I'M LEARNING</p>
       <h2>My Skills</h2>
-      <div class="skill-grid">
-        <div class="skill">HTML <small>Web structure</small></div>
-        <div class="skill">CSS <small>Web styling</small></div>
-        <div class="skill">Java <small>Programming</small></div>
-        <div class="skill">C <small>Programming</small></div>
-        <div class="skill">Networking <small>Computer networks</small></div>
-        <div class="skill">Troubleshooting <small>Technical support</small></div>
-        <div class="skill">Problem Solving <small>Analytical thinking</small></div>
-        <div class="skill">Installing Operating System <small>In different devices</small></div>
+      <div class="skill-grid stagger-grid">
+        <div class="skill spotlight-card tilt-card">HTML <small>Web structure</small></div>
+        <div class="skill spotlight-card tilt-card">CSS <small>Web styling</small></div>
+        <div class="skill spotlight-card tilt-card">Java <small>Programming</small></div>
+        <div class="skill spotlight-card tilt-card">C <small>Programming</small></div>
+        <div class="skill spotlight-card tilt-card">Networking <small>Computer networks</small></div>
+        <div class="skill spotlight-card tilt-card">Troubleshooting <small>Technical support</small></div>
+        <div class="skill spotlight-card tilt-card">Problem Solving <small>Analytical thinking</small></div>
+        <div class="skill spotlight-card tilt-card">Installing Operating System <small>In different devices</small></div>
       </div>
 
-      <p class="hint">
-        More skills incoming. Check back soon.
-      </p>
+      <p class="hint">More skills incoming. Check back soon.</p>
     </section>
 
-    <section class="reveal" id="projects">
+    <section class="section reveal" id="projects">
       <p class="eyebrow">WHAT I'VE WORKED ON</p>
       <h2>Featured Projects</h2>
-      <div class="project-grid">
-        <article class="project">
+      <div class="project-grid stagger-grid">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">01</span>
           <h3>Java Console Program</h3>
           <p>A simple Java application created as part of my programming practice.</p>
           <span class="tag">Java</span>
         </article>
-        <article class="project">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">02</span>
           <h3>Web Design Practice</h3>
           <p>A responsive website concept built while learning HTML and CSS.</p>
           <span class="tag">HTML · CSS</span>
         </article>
-        <article class="project">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">03</span>
-          <h3>Developing Bank Project App made in Java.</h3>
+          <h3>Developing Bank Project App made in Java</h3>
           <p>A simple bank account turns into digital banks with decent savings interest rate like 3.0% in GoTyme Bank.</p>
-          <span class="tag">GoTyme Bank . Maya</span>
+          <span class="tag">GoTyme Bank · Maya</span>
         </article>
-        <article class="project">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">04</span>
-          <h3>Made Certfications in Cisco Networking Academy and LinkedIn Learning</h3>
-          <p>I made it last 2nd semester during 1st year in BSIS course</p>
-          <span class="tag">Cisco Networking Academy . LinkedIn Learning</span>
+          <h3>Certifications in Cisco Networking Academy & LinkedIn Learning</h3>
+          <p>Completed during my 2nd semester as a 1st year BSIS student.</p>
+          <span class="tag">Cisco Networking Academy · LinkedIn Learning</span>
         </article>
-        <article class="project">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">05</span>
-          <h3>Joined Cheerdance Competition in CHMSU Sportsfest (Intramurals 2026)</h3>
-          <p>The Unit IV is 2nd Place and the champion is UNIT III.</p>
+          <h3>Cheerdance Competition — CHMSU Sportsfest 2026</h3>
+          <p>Represented Unit IV and placed 2nd Runner-Up (Champion: Unit III).</p>
           <span class="tag">LET'S GO UNIT IV!</span>
         </article>
-        <article class="project">
+        <article class="project spotlight-card tilt-card">
           <span class="project-number">06</span>
-          <h3>More activities and projects in life soon.</h3>
+          <h3>More Activities and Projects Soon</h3>
           <p>Check back soon for more info.</p>
-          <span class="tag">SOON TO PUBLISH THE FULL SITE. DEVELOPING...</span>
+          <span class="tag">DEVELOPING FULL SITE...</span>
         </article>
       </div>
     </section>
 
-    <section class="reveal" id="contact">
+    <section class="contact-section reveal" id="contact">
       <p class="eyebrow">LET'S CONNECT</p>
       <h2>Have a project or opportunity?</h2>
       <p>Feel free to reach out. I’d be happy to connect.</p>
-      <a class="button primary" href="mailto:fredrojo272@gmail.com">Email Me</a>
-      <a href="tel:09511221139">Call Me</a>
+      <div class="contact-actions">
+        <a class="button primary magnetic" href="mailto:fredrojo272@gmail.com">Email Me</a>
+        <a class="button secondary magnetic" href="tel:09511221139">Call Me</a>
+      </div>
 
       <div class="social-links">
-        <a href="https://www.facebook.com/frxd.rxjo.21"
-        target="_blank" rel="noopener norefferer">Facebook</a>
-        <a href="https://www.instagram.com/frxd_rjo.java/"
-        target="_blank" rel="noopener norefferer">Instagram</a>
-        <a href="www.linkedin.com/in/fred-rojo-penetrante-355706441"
-        target="_blank" rel="noopener norefferer">LinkedIn</a>
-        <a href="https://www.threads.com/@frxd_rjo.java"
-        target="_blank" rel="noopener norefferer">Threads</a>
+        <a class="magnetic" href="https://www.facebook.com/frxd.rxjo.21" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="magnetic" href="https://www.instagram.com/frxd_rjo.java/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="magnetic" href="https://www.linkedin.com/in/fred-rojo-penetrante-355706441" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="magnetic" href="https://www.threads.com/@frxd_rjo.java" target="_blank" rel="noopener noreferrer">Threads</a>
       </div>
     </section>
   </main>
