@@ -1117,3 +1117,15 @@ a.contact-item:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.monogram-img {
+  width: 135px;
+  height: 135px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 78% 35%;
+  border: 3px solid var(--accent-bright);
+  box-shadow: 0 0 35px rgba(16, 185, 129, 0.35);
+  display: block;
+}
