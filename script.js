@@ -244,55 +244,23 @@ document.getElementById('contactForm').addEventListener('submit', (e) => {
 });
 
 // =========================================================
-// INTERACTIVE DUAL CURSOR + NETWORK PARTICLE CONSTELLATION
+// INTERACTIVE CURSOR GLOW + NETWORK PARTICLE CONSTELLATION
 // =========================================================
 (() => {
   const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
-  const dot = document.getElementById('cursorDot');
-  const ring = document.getElementById('cursorRing');
   const glow = document.getElementById('cursorGlow');
   const canvas = document.getElementById('networkCanvas');
 
   let mouseX = window.innerWidth / 2;
   let mouseY = window.innerHeight / 2;
-  let ringX = mouseX;
-  let ringY = mouseY;
 
-  if (!isTouchDevice && dot && ring && glow) {
+  if (!isTouchDevice && glow) {
     window.addEventListener('mousemove', (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      dot.style.left = `${mouseX}px`;
-      dot.style.top = `${mouseY}px`;
       glow.style.left = `${mouseX}px`;
       glow.style.top = `${mouseY}px`;
     });
-
-    // Smooth spring follow para sa outer ring
-    const animateCursor = () => {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
-      ring.style.left = `${ringX}px`;
-      ring.style.top = `${ringY}px`;
-      requestAnimationFrame(animateCursor);
-    };
-    animateCursor();
-
-    // Hover scale effect sa lahat ng interactive items
-    const interactiveSelectors = 'a, button, input, textarea, .clickable-project, .tech-pill, .stat-item';
-    document.addEventListener('mouseover', (e) => {
-      if (e.target.closest(interactiveSelectors)) {
-        document.body.classList.add('cursor-hover');
-      }
-    });
-    document.addEventListener('mouseout', (e) => {
-      if (e.target.closest(interactiveSelectors)) {
-        document.body.classList.remove('cursor-hover');
-      }
-    });
-
-    window.addEventListener('mousedown', () => document.body.classList.add('cursor-click'));
-    window.addEventListener('mouseup', () => document.body.classList.remove('cursor-click'));
   }
 
   // Interactive IT Network Particle Constellation
