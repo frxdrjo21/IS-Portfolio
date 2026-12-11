@@ -1129,3 +1129,100 @@ a.contact-item:hover {
   box-shadow: 0 0 35px rgba(16, 185, 129, 0.35);
   display: block;
 }
+
+/* =========================================================
+   ADVANCED CURSOR, PARTICLE CANVAS & PARALLAX ANIMATIONS
+   ========================================================= */
+
+#networkCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.65;
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.13) 0%, rgba(16, 185, 129, 0) 70%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  will-change: transform, width, height;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: #34d399;
+  box-shadow: 0 0 12px rgba(52, 211, 153, 0.9);
+  transition: transform 0.08s ease-out, background 0.2s ease;
+}
+
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(52, 211, 153, 0.55);
+  background: rgba(16, 185, 129, 0.04);
+  transition: width 0.22s ease, height 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+/* Hover state kapag tumapat sa clickable elements */
+body.cursor-hover .cursor-ring {
+  width: 58px;
+  height: 58px;
+  border-color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.25);
+}
+
+body.cursor-hover .cursor-dot {
+  background: #ffffff;
+}
+
+/* Click ripple pulse */
+body.cursor-click .cursor-ring {
+  width: 26px;
+  height: 26px;
+  border-color: #6ee7b7;
+}
+
+/* Smooth floating animation para sa hero badges */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.badge-top-left {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.badge-bottom-right {
+  animation: floatSlow 5.2s ease-in-out infinite 1s;
+}
+
+/* Hide custom cursor on touch/mobile screens */
+@media (pointer: coarse), (max-width: 768px) {
+  .cursor-dot,
+  .cursor-ring,
+  .cursor-glow {
+    display: none !important;
+  }
+}
