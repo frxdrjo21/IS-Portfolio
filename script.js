@@ -333,3 +333,26 @@ document.getElementById('contactForm').addEventListener('submit', (e) => {
     drawParticles();
   }
 })();
+
+// Circular Profile Photo Favicon
+(() => {
+  const img = new Image();
+  img.src = 'profile.jpeg';
+  img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = 64;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    ctx.beginPath();
+    ctx.arc(32, 32, 32, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+    ctx.drawImage(img, 0, 0, 64, 64);
+
+    let link = document.querySelector("link[rel*='icon']") || document.createElement('link');
+    link.type = 'image/png';
+    link.rel = 'icon';
+    link.href = canvas.toDataURL('image/png');
+    document.head.appendChild(link);
+  };
+})();
